@@ -1,5 +1,6 @@
 <h1 align="center">Gabriel Palmar</h1>
 <h3 align="center">Senior Backend Engineer</h3>
+<h3 align="center">Senior Frontend Engineer</h3>
 
 <p align="center">
   <a href="https://palmardev.com" target="_blank">
