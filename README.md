@@ -16,7 +16,7 @@
 
 ## 🚀 About Me
 
-I am a **Senior Backend Engineer at Crimsontide**, specialized in building scalable, secure, and high-performance systems.
+I am a **Senior Backend Engineer**, specialized in building scalable, secure, and high-performance systems.
 
 - 🔥 Focused on backend architecture, security, and real-time systems  
 - ⚡ Experience designing APIs, authentication systems, and distributed services  
