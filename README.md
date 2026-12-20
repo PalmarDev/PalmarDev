@@ -1,87 +1,32 @@
-<h1 align="center">Gabriel Palmar</h1>
-<h3 align="center">Senior Backend Engineer</h3>
-<h3 align="center">Senior Frontend Engineer</h3>
-
-<p align="center">
-  <a href="https://palmardev.com" target="_blank">
-    <img src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="650px" alt="Gabriel Palmar" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=24&pause=1000&color=FF2D2D&center=true&vCenter=true&width=600&lines=Senior+Backend+Engineer;Fullstack+Developer;Scalable+Systems+%7C+Security+%7C+AI+Integration;Spring+Boot+%7C+Node.js+%7C+Next.js" />
-</p>
-
----
-
-## 🚀 About Me
-
-I am a **Senior Backend Engineer**, specialized in building scalable, secure, and high-performance systems.
-
-- 🔥 Focused on backend architecture, security, and real-time systems  
-- ⚡ Experience designing APIs, authentication systems, and distributed services  
-- 🧠 Strong fullstack background with modern frontend frameworks  
-- 🌍 Passionate about AI-driven platforms and system optimization  
-
----
-
-## 🧠 Tech Stack
-
-### 🖥️ Backend
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://img.icons8.com/color/480/spring-logo.png" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40"/>
-</p>
-
-### 🌐 Frontend
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" width="60"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-official.svg" width="40"/>
-</p>
-
-### ⚙️ Other Technologies
-<p>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" width="40"/>
-</p>
-
----
-
-## 🏗️ What I Build
-
-- 🔐 Secure authentication systems (JWT, MFA, OAuth2)
-- 📊 Real-time analytics systems (People Flow, monitoring)
-- ⚡ High-performance REST APIs & microservices
-- 🤖 AI-integrated backend services
-- 🌐 Fullstack applications with modern UX
-
----
-
-## 📂 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/PalmarDev?tab=repositories">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&width=500&lines=Explore+My+Projects" />
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PalmarDev&theme=dark&show_icons=true"/>
-</p>
-
----
+<h1 align="center">Gabriel Palmar</h1><p align="center">
+  <strong>Senior Full-Stack Engineer</strong> &nbsp;·&nbsp; Venezuela
+</p><p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/spring/spring-original.svg" width="32" height="32" alt="Spring Boot" title="Spring Boot" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="32" height="32" alt="React" title="React" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker" />
+</p><p align="center">
+  <a href="https://palmardev.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/PalmarDev?tab=repositories">Public repositories</a>
+</p>I build software for retail teams and control rooms. I design APIs with Java and Spring Boot, model data in PostgreSQL, and build web interfaces with TypeScript, React, and Next.js.
+What I’m building
+Gestionamiento · Inventory and sales
+I built a visual label editor in Next.js and connected it to inventory and checkout. Shop owners can print a barcode and use it to track a product from delivery to sale. PostgreSQL row-level security keeps each company’s records separate.
+visionai · Video analytics
+Operators can mark restricted areas, set loitering thresholds, and review camera alerts alongside the images that triggered them. In a live test with two cameras, I verified that restarting one feed left the other running.
+UrbanAI · Traffic monitoring
+I connected simulated traffic sensors to a dashboard for reviewing possible violations. Operators can inspect the evidence and record a decision. An audit log preserves the history of each review.
+Public code samples
+- Spring Boot REST API — Follow a request from the book catalog controller to the Spring Data JPA repository.
+- Interactive 3D portfolio — See how I used React Three Fiber to arrange icons on a sphere and control its rotation with the mouse wheel.
+Tools I use
+Area	Technologies
+Backend	Java, Spring Boot, Node.js, Express, Python
+Frontend	TypeScript, React, Next.js, CSS Modules, Three.js
+Data	PostgreSQL, Redis, MongoDB, MySQL
+Security	Spring Security, OAuth 2.0, JWT, MFA
+Real-time	WebSockets, Server-Sent Events
+Testing & delivery	Testcontainers, Playwright, Flyway, Docker
